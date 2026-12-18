@@ -1,0 +1,17 @@
+---
+title: "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework"
+dek: "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited..."
+domain: research
+relevance: 4
+author: "arXiv"
+readTime: 1
+date: 2026-12-18
+featured: false
+gradient: grad-4
+---
+
+arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-of-the-Loop (HOOTL) are represented as policies in one environment with explicit intent and delegated authority. Phase 1 uses 100 paired scenarios in each cell of a 4x2x2x2 factorial. Adaptive Oversight exceeds HITL return by 3.90 (paired 95% interval [3.56, 4.25]), captures 2.83 more value, uses 10.49 fewer busy steps, and records no unauthorized silent Engages. HOTL and HOOTL capture more raw value but produce about 48 and 53 unauthorized actions per 100 eligible Engages. Phase 2 compares four linear ablations over 10 seeds. Imitation-supported policies retain zero unauthorized actions; REINFORCE is unstable and loses 12.23 return relative to Adaptive. Phase 3 evaluates 10 logistic attention models. Relative to naive costly-look HOTL, learned attention increases return by 1.27 and uses 21.72 fewer looks per 100 eligible engagements, suggesting the utility of modeling attention in this manner.
+
+---
+
+*Source: [arXiv](https://arxiv.org/abs/2612.27429)*
